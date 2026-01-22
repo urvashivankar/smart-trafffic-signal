@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# OpenCV / ML
+*.pt
+*.onnx
+data/traffic_video.mp4
+logs/*.csv
+data/status.json
+
+# IDE
+.vscode/
+.idea/
